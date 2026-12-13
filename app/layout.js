@@ -1,4 +1,4 @@
-export const metadata = {
+﻿export const metadata = {
   title: "A7MD Stickers",
   description: "Convert videos to WhatsApp audio stickers"
 };
@@ -12,3 +12,4 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+

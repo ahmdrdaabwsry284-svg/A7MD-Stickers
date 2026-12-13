@@ -1,0 +1,5 @@
+node_modules
+.next/
+server/session/
+*.backup.js
+*.before-pairing.js
