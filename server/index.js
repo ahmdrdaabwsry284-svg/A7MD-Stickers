@@ -75,4 +75,4 @@ app.post("/api/convert", upload.single("video"), async (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, "0.0.0.0", () => {
-  console.log(A7MD Server running on ${PORT});
+  console.log(`A7MD Server running on ${PORT}`);
