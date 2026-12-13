@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "https://photograph-handhelds-procurement-floral.trycloudflare.com";
+const API = "https://extensions-largely-begins-thomas.trycloudflare.com";
 
 
 export default function Home() {
@@ -16,7 +16,7 @@ export default function Home() {
   useEffect(() => {
     const check = async () => {
       try {
-        const res = await fetch("https://photograph-handhelds-procurement-floral.trycloudflare.com/api/whatsapp/status");
+        const res = await fetch("https://extensions-largely-begins-thomas.trycloudflare.com/api/whatsapp/status");
         const data = await res.json();
         setStatus(data.status);
       } catch {
@@ -33,7 +33,7 @@ export default function Home() {
     setMessage("");
     setCode("");
     try {
-      const res = await fetch("https://photograph-handhelds-procurement-floral.trycloudflare.com/api/whatsapp/pair", {
+      const res = await fetch("https://extensions-largely-begins-thomas.trycloudflare.com/api/whatsapp/pair", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ phone })
@@ -56,7 +56,7 @@ export default function Home() {
     try {
       const form = new FormData();
       form.append("video", video);
-      const res = await fetch("https://photograph-handhelds-procurement-floral.trycloudflare.com/api/convert", {
+      const res = await fetch("https://extensions-largely-begins-thomas.trycloudflare.com/api/convert", {
         method: "POST",
         body: form
       });
@@ -164,4 +164,5 @@ const buttonStyle = {
   background: "#8b5cf6", color: "white", fontSize: 16,
   cursor: "pointer", marginTop: 10
 };
+
 
