@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-const API = "https://logos-poetry-julia-boring.trycloudflare.com";
+const API = "https://photograph-handhelds-procurement-floral.trycloudflare.com";
+
 
 export default function Home() {
   const [phone, setPhone] = useState("");
@@ -15,7 +16,7 @@ export default function Home() {
   useEffect(() => {
     const check = async () => {
       try {
-        const res = await fetch("https://logos-poetry-julia-boring.trycloudflare.com/api/whatsapp/status");
+        const res = await fetch("https://photograph-handhelds-procurement-floral.trycloudflare.com/api/whatsapp/status");
         const data = await res.json();
         setStatus(data.status);
       } catch {
@@ -32,7 +33,7 @@ export default function Home() {
     setMessage("");
     setCode("");
     try {
-      const res = await fetch("https://logos-poetry-julia-boring.trycloudflare.com/api/whatsapp/pair", {
+      const res = await fetch("https://photograph-handhelds-procurement-floral.trycloudflare.com/api/whatsapp/pair", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ phone })
@@ -55,7 +56,7 @@ export default function Home() {
     try {
       const form = new FormData();
       form.append("video", video);
-      const res = await fetch("https://logos-poetry-julia-boring.trycloudflare.com/api/convert", {
+      const res = await fetch("https://photograph-handhelds-procurement-floral.trycloudflare.com/api/convert", {
         method: "POST",
         body: form
       });
